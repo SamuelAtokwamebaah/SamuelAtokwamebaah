@@ -51,6 +51,19 @@ notice on its own.
 
 [Open the map](https://samuelatokwamebaah.github.io/related-party-lending-network)
 
+**[thin-file-credit-risk](https://github.com/SamuelAtokwamebaah/thin-file-credit-risk)**
+turns from the institutions to the lending decision itself, and asks whether a
+credit model judges borrowers with little credit history differently from
+everyone else. A scorecard and a gradient-boosting challenger are measured at
+the same cutoff. At one cutoff applied to the whole book the policy refuses
+10.7% of thin-file borrowers who would have repaid, against 7.6% of thick-file
+ones, 1.40 times as often, while catching more of their defaulters too, because
+the group is genuinely riskier. The book is under-priced by 6.2%, almost none of
+it calibration error. Three remedies are tried and none of them closes the gap.
+The data is Home Credit's, real but anonymised, and not Ghanaian.
+
+[Open the dashboard](https://samuelatokwamebaah.github.io/thin-file-credit-risk/)
+
 ## In development
 
 A journal paper on supervisory timing under Act 930, measuring the interval
